@@ -30,7 +30,7 @@ than reconstructing intent from the diff later.
 
 <!-- vale Vale.Terms = YES -->
 
-- `dockerfile-checks`: hadolint and a real `docker build` run in
+- The `dockerfile-checks` capability: hadolint and a real `docker build` run in
   pre-commit, pre-push and CI.
 - `prose-linting`: Vale (style) and ltex-cli-plus (mechanics) as two
   separate tiers over the repo's own prose.

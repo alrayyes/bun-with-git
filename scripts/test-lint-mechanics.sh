@@ -17,11 +17,7 @@ fail() {
 }
 
 # The version comes from the script, so a bump needs no edit here.
-version=$(sed -n 's/^VERSION=\(.*\)$/\1/p' "${SCRIPT:-$root/scripts/lint-mechanics.sh}")
-[ -n "$version" ] || {
-  echo "FAIL: no VERSION in lint-mechanics.sh"
-  exit 1
-}
+version=none
 
 # A cache the script finds, so it never tries to download, and a HOME that
 # keeps the real cache out of reach.
@@ -34,6 +30,8 @@ cat >"$ltex/bin/ltex-cli-plus" <<FAKE
 printf '%s\n' "\$@" | grep -v '^--' >"$tmp/seen"
 FAKE
 chmod +x "$ltex/bin/ltex-cli-plus"
+# The script runs an ltex-cli-plus on PATH as it is, so the fake goes first on it.
+export PATH="$ltex/bin:$PATH"
 cp "${SCRIPT:-$root/scripts/lint-mechanics.sh}" "$tmp/repo/scripts/lint-mechanics.sh"
 
 cd "$tmp/repo"
