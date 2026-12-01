@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/alrayyes/bun-with-git/compare/1.0.6...1.0.7) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump oven/bun from 1.4.4-alpine to 1.4.5-alpine ([#93](https://github.com/alrayyes/bun-with-git/issues/93)) ([cb6ff79](https://github.com/alrayyes/bun-with-git/commit/cb6ff799a7870bde4bcb68a2e406397ecb5e94e2))
+
 ## [1.0.6](https://github.com/alrayyes/bun-with-git/compare/1.0.5...1.0.6) (2026-10-26)
 
 
