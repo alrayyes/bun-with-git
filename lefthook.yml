@@ -52,7 +52,7 @@ pre-commit:
         # and Prettier do, so this has to be excluded here too.
         - ".claude/commands/**"
         - ".claude/skills/**"
-      run: vale --minAlertLevel=error {staged_files}
+      run: ./scripts/vale.sh --minAlertLevel=error {staged_files}
 
 commit-msg:
   jobs:
