@@ -32,6 +32,8 @@ jobs:
         run: bun install --frozen-lockfile
       - name: workflow gates
         run: bun test scripts/ci-gates.test.ts
+      - name: the secret scan reads a pull request's commits
+        run: ./scripts/test-secret-scan.sh && shellcheck scripts/test-secret-scan.sh
       - name: biome check
         run: bun run lint
       - name: sort-package-json --check
