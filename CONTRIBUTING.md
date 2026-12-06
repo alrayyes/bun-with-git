@@ -39,7 +39,7 @@ docker run --rm -v "$PWD:/app" -w /app hadolint/hadolint:v2.15.1-alpine@sha256:a
 bun run lint                # biome check ., the check-only form
 bun run format               # biome check --write ., the fixer
 
-bun run format:check        # prettier --check, add --write to fix
+bun run format:check        # biome format, add --write to fix
 bun run lint:md
 bun run lint:prose          # vale
 bun run lint:mechanics      # ltex-cli-plus
