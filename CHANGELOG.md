@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.8](https://github.com/alrayyes/bun-with-git/compare/1.0.7...1.0.8) (2027-01-01)
+
+
+### Bug Fixes
+
+* **ci:** merge Dependabot pull requests with RELEASE_TOKEN ([#124](https://github.com/alrayyes/bun-with-git/issues/124)) ([9365958](https://github.com/alrayyes/bun-with-git/commit/9365958e2edb11d0efbca9116f90acf8f0acacb7))
+* **deps:** bump oven/bun from 1.4.5-alpine to 1.5.0-alpine ([#121](https://github.com/alrayyes/bun-with-git/issues/121)) ([686f1bf](https://github.com/alrayyes/bun-with-git/commit/686f1bf7bdaac7ff4452f66723d172040af4fabb))
+
 ## [1.0.7](https://github.com/alrayyes/bun-with-git/compare/1.0.6...1.0.7) (2026-12-01)
 
 
